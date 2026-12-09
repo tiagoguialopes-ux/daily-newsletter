@@ -8,15 +8,20 @@ https://digital-strategy.ec.europa.eu/en/consultations/future-euroqci-activities
 https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-trusted-flaggers-under-digital-services-act-dsa|||2026-12-02
 https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa|||2026-12-04
 https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-safeguarding-eus-data-sovereignty|||2026-12-02
+https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-ninth-meeting|||2026-12-09
 https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging|||2026-12-08
 https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act|||2026-12-08
 https://digital-strategy.ec.europa.eu/en/news/commission-funds-four-news-media-projects-eur166-million-foster-pan-european-reporting|||2026-12-02
+https://digital-strategy.ec.europa.eu/en/news/commission-hosts-youth-policy-dialogue-protection-minors-online-and-cyberbullying|||2026-12-09
 https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and|||2026-12-04
 https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial|||2026-12-03
 https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act|||2026-12-04
+https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-design-first-important-project-common-european-interest-ai|||2026-12-09
 https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu|||2026-12-04
 https://digital-strategy.ec.europa.eu/en/news/eu-and-kenya-hold-successful-digital-dialogue|||2026-12-02
 https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply|||2026-12-03
+https://digital-strategy.ec.europa.eu/en/news/eu-kids-act-restrict-social-media-platforms-access-children-eu|||2026-12-09
+https://digital-strategy.ec.europa.eu/en/news/european-citizens-panel-democratic-resilience-will-bring-eu-citizens-together-discuss-ways|||2026-12-09
 https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors|||2026-12-04
 https://digital-strategy.ec.europa.eu/en/news/results-2026-call-proposals-pan-european-reporting|||2026-12-02
 https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying|||2026-12-04
@@ -27,6 +32,7 @@ https://eco.sapo.pt/ultimas/|||2026-12-08
 https://totaltele.com/geolinks-expands-intracom-telecom-partnership-to-scale-licensed-mmwave-fwa-across-the-u-s/|||2026-12-02
 https://totaltele.com/titanx-publishes-first-annual-phone-intent-benchmark-report-who-actually-answers-a-cold-call/|||2026-12-02
 https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/|||2026-12-03
+https://totaltele.com/verizon-announces-plans-to-acquire-fidium-for-6-5bn/|||2026-12-09
 https://www.agcom.it/comunicazione/comunicati-stampa/aumenta-leta-media-prevale-il-lavoro-autonomo-accelera-il-web|||2026-12-03
 https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-84|||2026-12-03
 https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-85|||2026-12-02
@@ -54,6 +60,7 @@ https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/extinction-de
 https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-de-service-mobile-ocean-indien-031226.html|||2026-12-04
 https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-des-services-mobiles-en-france-hexagonale-171126.html|||2026-12-04
 https://www.arcep.fr/actualites/les-prises-de-parole/detail/n/discours-ldlr-30-ans-arcep-301126.html|||2026-12-02
+https://www.bipt.be/sectors/publication/bipt-strategic-plan-2027-2029|||2026-12-09
 https://www.bipt.be/sectors/publication/communication-of-12-november-2026-regarding-the-assessment-of-the-bpost-tariffs-considered-within-the-framework-of-the-european-regulation-on-cross-border-parcel-delivery-services|||2026-12-07
 https://www.bipt.be/sectors/publication/communication-of-17-november-2026-on-the-benchmarking-of-the-fixed-service-and-convergent-bundle-rates-on-the-residential-market-tariffs-applied-in-q4-2026|||2026-12-08
 https://www.bipt.be/sectors/publication/communication-of-17-november-2026-regarding-the-belgian-postal-services-observatory-for-2025|||2026-12-08
@@ -96,6 +103,7 @@ https://www.lightreading.com/6g/eurobites-ericsson-cozies-up-to-etisalat-for-6g-
 https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia|||2026-12-03
 https://www.lightreading.com/broadband/fcc-broadband-groups-seek-rehearing-on-usf-decision|||2026-12-03
 https://www.lightreading.com/broadband/the-buildout-frontier-internet-signs-bead-award-in-indiana|||2026-12-04
+https://www.lightreading.com/cable-technology/cable-bets-big-on-hfc-upgrades-but-investors-demand-a-payoff|||2026-12-09
 https://www.lightreading.com/cable-technology/spectrum-comcast-make-push-to-consolidate-and-cull-industry-orgs-and-events|||2026-12-04
 https://www.lightreading.com/cable-technology/spectrum-dropping-projects-that-aren-t-directly-tied-to-internet-growth-ceo|||2026-12-08
 https://www.lightreading.com/cable-technology/spectrum-launches-refer-a-friend-program-for-broadband|||2026-12-08
@@ -108,3 +116,4 @@ https://www.lightreading.com/optical-networking/retn-faces-unprecedented-ban-on-
 https://www.lightreading.com/regulatory-politics/dish-wireless-804m-in-settlements-reach-american-tower-comcast-and-spectrum-but-not-crown-castle|||2026-12-08
 https://www.lightreading.com/satellite/nvidia-spacex-team-on-space-computing-platform|||2026-12-02
 https://www.lightreading.com/smartphones-devices/asia-pacific-to-power-esim-boom-700-million-connections-by-2031|||2026-12-04
+https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia|||2026-12-09
