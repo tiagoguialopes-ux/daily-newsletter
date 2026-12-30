@@ -18,14 +18,10 @@ https://digital-strategy.ec.europa.eu/en/news/commission-launches-data-act-legal
 https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act|||2026-12-24
 https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets|||2026-12-29
 https://digital-strategy.ec.europa.eu/en/news/data-driven-transformation-introducing-bdti-essentials-online-course|||2026-12-23
+https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london|||2026-12-30
 https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply|||2026-12-29
 https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026|||2026-12-24
 https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding|||2026-12-24
-https://eco.sapo.pt/2026/12/22/andersen-iberia-integra-ana-bastos-e-paulo-morgado-como-socios-para-desenvolver-nova-area/|||2026-12-22
-https://eco.sapo.pt/2026/12/22/ciberataque-a-caixa-geral-de-depositos-o-que-ja-se-sabe-e-o-que-ainda-falta-saber/|||2026-12-22
-https://eco.sapo.pt/2026/12/22/ciberataque-a-caixa-testa-regras-europeias-da-banca/|||2026-12-22
-https://eco.sapo.pt/2026/12/22/fisco-prolonga-regime-transitorio-para-retificacao-de-faturas-e-regularizacao-do-iva-ate-2030/|||2026-12-22
-https://eco.sapo.pt/2026/12/22/operadoras-criticam-anacom-por-estender-licencas-so-ate-2028-prazo-conduz-ao-desvio-de-recursos/|||2026-12-22
 https://eco.sapo.pt/2026/12/23/banca-portuguesa-preocupada-com-onda-de-tentativas-de-fraude-ao-nivel-da-albania/|||2026-12-23
 https://eco.sapo.pt/2026/12/23/ginasio-gofit-sofre-ciberataque-que-permitiu-acesso-a-dados-pessoais/|||2026-12-23
 https://eco.sapo.pt/2026/12/23/luz-saude-vai-recorrer-de-decisao-da-autoridade-da-concorrencia/|||2026-12-23
@@ -42,10 +38,10 @@ https://eco.sapo.pt/2026/12/28/protecao-de-dados-alerta-para-oculos-inteligentes
 https://eco.sapo.pt/2026/12/29/custo-de-vida-na-mira-da-autoridade-da-concorrencia-no-proximo-ano/|||2026-12-29
 https://eco.sapo.pt/2026/12/29/diamantes-de-laboratorio-chineses-pressionam-industria-global/|||2026-12-29
 https://eco.sapo.pt/2026/12/29/empreendedorismo-nao-sao-cupcakes-diz-bruno-batista-em-livro/|||2026-12-29
+https://eco.sapo.pt/2026/12/30/inspecao-fica-mais-cara-em-2027-veiculos-ligeiros-vao-pagar-3854-euros/|||2026-12-30
 https://eco.sapo.pt/eventos/banking-on-change-3/|||2026-12-25
 https://eco.sapo.pt/opiniao/sustentabilidade-da-ambicao-a-capacidade-de-executar/|||2026-12-29
 https://eco.sapo.pt/ultimas/|||2026-12-28
-https://totaltele.com/ericsson-and-telefonica-demo-quantum-safe-5g-roaming/|||2026-12-22
 https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/|||2026-12-24
 https://www.agcom.it/comunicazione/comunicati-stampa/aumenta-leta-media-prevale-il-lavoro-autonomo-accelera-il-web|||2026-12-29
 https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-100|||2026-12-23
@@ -103,6 +99,4 @@ https://www.cnmc.es/prensa/inf-geografico-banda-ancha-20261202|||2026-12-29
 https://www.cnmc.es/prensa/panel-hogares-telecomunicaciones-20261218|||2026-12-28
 https://www.ilr.lu/cadre-legal/loi-du-28-juin-2023-modifiant-la-loi-modifiee-du-6-juin-2019/|||2026-12-28
 https://www.ilr.lu/espace-statistiques/statistiques/collecte-des-donnees-du-marche-ferroviaire/|||2026-12-24
-https://www.lightreading.com/security/at-t-to-plow-75m-into-cybersecurity-following-2024-data-breach|||2026-12-22
-https://www.lightreading.com/sustainability/greenwatch-ai-and-extreme-weather-dominate-in-2026|||2026-12-22
 https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule|||2026-12-23
